@@ -1,6 +1,6 @@
-# Время доклада :clock1:
+# Время доклада
 
-Время начала (`StartTime`) и окончания (`EndTime`) каждого доклада хранится в документе [Встречи](https://github.com/DotNetRu/Audit/tree/master/db/meetups) в [стандарте UTC](https://ru.wikipedia.org/wiki/Всемирное_координированное_время). Формат записи соответствует [ISO-8601](https://ru.wikipedia.org/wiki/ISO_8601) и для C#-програм может быть представлен [шаблоном](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings): `yyyy-MM-ddTHH:mm:ssZ`.
+Время начала (`StartTime`) и окончания (`EndTime`) каждого доклада хранятся в документе [Встречи](https://github.com/DotNetRu/Audit/tree/master/db/meetups) в [стандарте UTC](https://ru.wikipedia.org/wiki/Всемирное_координированное_время). Формат записи соответствует [ISO-8601](https://ru.wikipedia.org/wiki/ISO_8601) и для C#-програм может быть представлен [шаблоном](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings): `yyyy-MM-ddTHH:mm:ssZ`.
 
 Для перевода времени выступления из UTC в локальное время необходимо воспользоваться информацией о часовом поясе (`TimeZone`). Она хранится в документе [Сообщества](https://github.com/DotNetRu/Audit/tree/master/db/communities) по [стандарту IANA](https://www.iana.org/time-zones).
 
@@ -13,8 +13,10 @@
 | Саратов | Europe/Saratov | Saratov Standard Time | +04:00 |
 | Красноярск | Asia/Krasnoyarsk | North Asia Standard Time | +07:00 |
 
+## Рекомендации
 
-> :warning: Для отображения времени Встречи в пользовательском интерфейсе рекомендуется показывать его в локальном времени Сообщества в рамках которого произошла встреча.
+:warning:
+> Для отображения времени Встречи в пользовательском интерфейсе рекомендуется показывать его в локальном времени Сообщества в рамках которого произошла встреча.
 
 Преобразование времени в формате UTC в заданный часовой пояс:
 
@@ -24,7 +26,8 @@ var timeZone = TimeZoneInfo.FindSystemTimeZoneById("Russian Standard Time");
 var localTalkTime = TimeZoneInfo.ConvertTimeFromUtc(talkTime, timeZone);
 ```
 
-> :warning: Для хранения всегда необходимо преобразовывать локальное время в котором произошла встреча в стандарт UTC.
+:warning:
+> Для хранения всегда необходимо преобразовывать локальное время в котором произошла встреча в стандарт UTC.
 
 Преобразование времени в заданном часовом поясе в формат UTC:
 
