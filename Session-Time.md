@@ -12,6 +12,7 @@
 | Москва | Europe/Moscow | Russian Standard Time | +03:00 |
 | Саратов | Europe/Saratov | Saratov Standard Time | +04:00 |
 | Красноярск | Asia/Krasnoyarsk | North Asia Standard Time | +07:00 |
+| Казань | Europe/Moscow | Russian Standard Time | +03:00 |
 
 ## Рекомендации
 
