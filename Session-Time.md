@@ -6,7 +6,7 @@
 
 На данный момент [не существует стандартного способа работать кросс-платформенно с часовыми поясами](https://github.com/dotnet/corefx/issues/2538) в .NET. Поддержка базы данных IANA отсутствует для Windows систем. Для преобразования можно воспользоваться [библиотекой NodaTime](https://nodatime.org/) или [другими](https://github.com/mj1856/TimeZoneConverter) [решениями](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
-| Город | IANA Time Zone | Windows Time Zone | UTC Offset |
+| Город | [IANA Time Zone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) | [Windows Time Zone](https://docs.microsoft.com/ru-ru/dotnet/api/system.timezoneinfo.getsystemtimezones) | UTC Offset |
 | --- | --- | --- | ---: |
 | Санкт-Петербург | Europe/Moscow | Russian Standard Time | +03:00 |
 | Москва | Europe/Moscow | Russian Standard Time | +03:00 |
@@ -14,6 +14,7 @@
 | Красноярск | Asia/Krasnoyarsk | North Asia Standard Time | +07:00 |
 | Казань | Europe/Moscow | Russian Standard Time | +03:00 |
 | Новосибирск | Asia/Novosibirsk | Novosibirsk Standard Time | +07:00 |
+| Омск | Asia/Omsk | Omsk Standard Time | +06:00 |
 
 ## Рекомендации
 
