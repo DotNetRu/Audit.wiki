@@ -15,6 +15,7 @@
 | Казань | Europe/Moscow | Russian Standard Time | +03:00 |
 | Новосибирск | Asia/Novosibirsk | Novosibirsk Standard Time | +07:00 |
 | Омск | Asia/Omsk | Omsk Standard Time | +06:00 |
+| Нижний Новгород | Europe/Moscow | Russian Standard Time | +03:00 |
 
 ## Рекомендации
 
