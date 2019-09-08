@@ -18,6 +18,7 @@
 | Нижний Новгород | Europe/Moscow | Russian Standard Time | +03:00 |
 | Уфа | Asia/Yekaterinburg | Ekaterinburg Standard Time | +05:00 |
 | Самара | Europe/Samara | Russia Time Zone 3 | +04:00 |
+| Пенза | Europe/Moscow | Russian Standard Time | +03:00 |
 
 ## Рекомендации
 
