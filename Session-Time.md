@@ -20,7 +20,7 @@
 | Самара | Europe/Samara | Russia Time Zone 3 | +04:00 |
 | Пенза | Europe/Moscow | Russian Standard Time | +03:00 |
 | Краснодар | Europe/Moscow | Russian Standard Time | +03:00 |
-| Екатеринбург | ? | Ekaterinburg Standard Time | +05:00 |
+| Екатеринбург | Asia/Yekaterinburg | Ekaterinburg Standard Time | +05:00 |
 
 ## Рекомендации
 
