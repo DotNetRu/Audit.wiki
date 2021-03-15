@@ -4,7 +4,7 @@
 
 Для перевода времени выступления из UTC в локальное время необходимо воспользоваться информацией о часовом поясе (`TimeZone`). Она хранится в документе [Сообщества](https://github.com/DotNetRu/Audit/tree/master/db/communities) по [стандарту IANA](https://www.iana.org/time-zones).
 
-На данный момент [не существует стандартного способа работать кросс-платформенно с часовыми поясами](https://github.com/dotnet/corefx/issues/2538) в .NET. Поддержка базы данных IANA отсутствует для Windows систем. Для преобразования можно воспользоваться [библиотекой NodaTime](https://nodatime.org/) или [другими](https://github.com/mj1856/TimeZoneConverter) [решениями](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+На данный момент [не существует стандартного способа работать кросс-платформенно с часовыми поясами](https://github.com/dotnet/corefx/issues/2538) в .NET. Поддержка базы данных IANA отсутствует для Windows систем. Для преобразования можно воспользоваться [библиотекой NodaTime](https://nodatime.org/) или [другими](https://github.com/mattjohnsonpint/TimeZoneConverter) [решениями](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
 | Город | [IANA Time Zone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) | [Windows Time Zone](https://docs.microsoft.com/ru-ru/dotnet/api/system.timezoneinfo.getsystemtimezones) | UTC Offset |
 | --- | --- | --- | ---: |
